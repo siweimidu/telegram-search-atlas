@@ -1,0 +1,43 @@
+name: Update monthly active stats
+
+on:
+  schedule:
+    # 08:17 Asia/Shanghai every day. GitHub cron is UTC.
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-monthly-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Read t.me public pages and update history
+        run: python scripts/update_stats.py
+
+      - name: Commit stats snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats.json data/history.json
+          if git diff --cached --quiet; then
+            echo "No stats changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(stats): daily monthly active snapshot"
+          git push

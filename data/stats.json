@@ -1,0 +1,255 @@
+{
+  "as_of": "2026-12-30",
+  "updated_at": "2026-12-30T01:51:28+08:00",
+  "source": "https://t.me/<username> public pages",
+  "items": {
+    "kuai": {
+      "monthly_users": 7023306,
+      "approx_wan": 702,
+      "previous": 6866757,
+      "delta": 156549,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "antseek": {
+      "monthly_users": 3297628,
+      "approx_wan": 330,
+      "previous": 3251258,
+      "delta": 46370,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "jsjs": {
+      "monthly_users": 3101826,
+      "approx_wan": 310,
+      "previous": 2807126,
+      "delta": 294700,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "smss": {
+      "monthly_users": 2535943,
+      "approx_wan": 254,
+      "previous": 2732944,
+      "delta": -197001,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "soso": {
+      "monthly_users": 2832069,
+      "approx_wan": 283,
+      "previous": 2693643,
+      "delta": 138426,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "cjyq": {
+      "monthly_users": 1921057,
+      "approx_wan": 192,
+      "previous": 2200821,
+      "delta": -279764,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "haisou": {
+      "monthly_users": 1784695,
+      "approx_wan": 178,
+      "previous": 1858911,
+      "delta": -74216,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "ucuc": {
+      "monthly_users": 1147351,
+      "approx_wan": 115,
+      "previous": 1137813,
+      "delta": 9538,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "shunsou": {
+      "monthly_users": 1126019,
+      "approx_wan": 113,
+      "previous": 1122812,
+      "delta": 3207,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "jiso": {
+      "monthly_users": 1148141,
+      "approx_wan": 115,
+      "previous": 1088706,
+      "delta": 59435,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "zwsy": {
+      "monthly_users": 1021117,
+      "approx_wan": 102,
+      "previous": 1020655,
+      "delta": 462,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "nisou": {
+      "monthly_users": 933307,
+      "approx_wan": 93,
+      "previous": 990607,
+      "delta": -57300,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "super": {
+      "monthly_users": 979963,
+      "approx_wan": 98,
+      "previous": 898325,
+      "delta": 81638,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "weiso": {
+      "monthly_users": 960666,
+      "approx_wan": 96,
+      "previous": 888398,
+      "delta": 72268,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "supersuo": {
+      "monthly_users": 997399,
+      "approx_wan": 100,
+      "previous": 888385,
+      "delta": 109014,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "nzss": {
+      "monthly_users": 768305,
+      "approx_wan": 77,
+      "previous": 815278,
+      "delta": -46973,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "syjq": {
+      "monthly_users": 771887,
+      "approx_wan": 77,
+      "previous": 773620,
+      "delta": -1733,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "cjsy": {
+      "monthly_users": 835851,
+      "approx_wan": 84,
+      "previous": 666756,
+      "delta": 169095,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "teletop": {
+      "monthly_users": 409125,
+      "approx_wan": 41,
+      "previous": 375215,
+      "delta": 33910,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "cjss": {
+      "monthly_users": 338408,
+      "approx_wan": 34,
+      "previous": 338262,
+      "delta": 146,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "xbso": {
+      "monthly_users": 167019,
+      "approx_wan": 17,
+      "previous": 166932,
+      "delta": 87,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "ssou": {
+      "monthly_users": 159011,
+      "approx_wan": 16,
+      "previous": 135047,
+      "delta": 23964,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "ssso": {
+      "monthly_users": 131776,
+      "approx_wan": 13,
+      "previous": 131597,
+      "delta": 179,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "letstg": {
+      "monthly_users": 115212,
+      "approx_wan": 12,
+      "previous": 112981,
+      "delta": 2231,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "jisu55": {
+      "monthly_users": 171569,
+      "approx_wan": 17,
+      "previous": 71289,
+      "delta": 100280,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "robosearch": {
+      "monthly_users": 24421,
+      "approx_wan": 2,
+      "previous": 21275,
+      "delta": 3146,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "jimux": {
+      "monthly_users": 14400,
+      "approx_wan": 1,
+      "previous": 14032,
+      "delta": 368,
+      "status": "ok",
+      "last_success": "2026-12-30"
+    },
+    "damosuo": {
+      "monthly_users": null,
+      "approx_wan": null,
+      "previous": null,
+      "delta": null,
+      "status": "unavailable",
+      "last_success": null
+    },
+    "feimi": {
+      "monthly_users": null,
+      "approx_wan": null,
+      "previous": null,
+      "delta": null,
+      "status": "unavailable",
+      "last_success": null
+    },
+    "quannsou": {
+      "monthly_users": null,
+      "approx_wan": null,
+      "previous": null,
+      "delta": null,
+      "status": "unavailable",
+      "last_success": null
+    },
+    "souluo": {
+      "monthly_users": null,
+      "approx_wan": null,
+      "previous": null,
+      "delta": null,
+      "status": "unavailable",
+      "last_success": null
+    }
+  }
+}
