@@ -2,8 +2,8 @@
 
 一个面向 Telegram 中文搜索机器人的导航站。收录 31 个入口，展示直接邀请、二级邀请、一级搜索、二级搜索、群内搜索和每月搜索被动收益；月活每天由 GitHub Actions 自动读取 `t.me` 公开页并写入历史。
 
-- 站点地址：https://352388732.github.io/telegram-search-atlas/
-- 源码仓库：https://github.com/352388732/telegram-search-atlas
+- 站点地址：https://siweimidu.github.io/telegram-search-atlas/
+- 源码仓库：https://github.com/siweimidu/telegram-search-atlas
 - 数据更新：每天 08:15（北京时间）
 
 ## 设计
@@ -49,7 +49,7 @@ python scripts/update_stats.py
 
 也可以在 Actions 页面手动运行：
 
-https://github.com/352388732/telegram-search-atlas/actions/workflows/update-stats.yml
+https://github.com/siweimidu/telegram-search-atlas/actions/workflows/update-stats.yml
 
 ## 月活口径
 
