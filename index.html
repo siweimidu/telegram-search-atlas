@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>检索志 Telegram 中文搜索导航</title>
-<meta name="description" content="收录 31 个 Telegram 中文搜索入口。每日自动记录 t.me 公开月活，保留历史，帮助你在众多搜索机器人之间找到坐标。">
-<meta name="theme-color" content="#F4EEE3">
-<meta property="og:title" content="检索志 Telegram 中文搜索导航">
-<meta property="og:description" content="31 个 Telegram 中文搜索入口的秩序与坐标。每日自动更新公开月活。">
+<title>Search Atlas · Telegram 搜索导航</title>
+<meta name="description" content="31 个 Telegram 中文搜索机器人的清晰目录。按月活排序，每日自动更新公开数据。">
+<meta name="theme-color" content="#FAF9F5">
+<meta property="og:title" content="Search Atlas · Telegram 搜索导航">
+<meta property="og:description" content="31 个 Telegram 中文搜索机器人的清晰目录。按月活排序，每日自动更新公开数据。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://352388732.github.io/telegram-search-atlas/">
 <meta property="og:image" content="https://352388732.github.io/telegram-search-atlas/assets/og-cover.png">
@@ -23,13 +23,13 @@
 
 <header class="site-header" id="top">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="检索志 首页">
+    <a class="brand" href="#top" aria-label="Search Atlas 首页">
       <span class="brand-seal" aria-hidden="true">索</span>
-      <span class="brand-text"><b>检索志</b><small>SEARCH ATLAS</small></span>
+      <span class="brand-text"><b>Search Atlas</b><small>检索导航</small></span>
     </a>
     <nav class="site-nav" aria-label="主导航">
-      <a href="#directory">入口索引</a>
-      <a href="#terrain">月活地形</a>
+      <a href="#directory">全部入口</a>
+      <a href="#rank">月活排行</a>
       <a href="#method">数据方法</a>
     </nav>
     <a class="github-btn" href="https://github.com/352388732/telegram-search-atlas" target="_blank" rel="noopener" aria-label="打开此项目的 GitHub 仓库">
@@ -43,47 +43,36 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow reveal"><span></span>VOL 01 / TELEGRAM SEARCH INDEX</p>
-        <h1 class="reveal" style="--d:80ms"><span class="h1-top">搜索入口的</span><span class="h1-big">秩序</span></h1>
-        <p class="hero-lede reveal" style="--d:160ms">31 个 Telegram 中文搜索入口在一张索引里各归其位。每天自动记录公开月活，把流动的数字留成可读的轨迹。</p>
-        <div class="hero-actions reveal" style="--d:230ms">
-          <a class="btn btn-primary magnetic" href="#directory"><span>进入索引</span><i aria-hidden="true">↘</i></a>
-          <a class="btn btn-text" href="#method">查看更新方法 <i aria-hidden="true">→</i></a>
+        <p class="eyebrow reveal"><span></span>SEARCH DIRECTORY <b>2026</b></p>
+        <h1 class="reveal" style="--d:60ms">Telegram <span>搜索导航</span></h1>
+        <p class="hero-lede reveal" style="--d:120ms">31 个中文搜索机器人的清晰目录。按月活排序，每日读取公开页面并保留历史。一个入口的流量与规则，在这里一眼看清。</p>
+        <div class="hero-actions reveal" style="--d:180ms">
+          <a class="btn btn-primary magnetic" href="#directory"><span>浏览全部入口</span><i aria-hidden="true">↘</i></a>
+          <a class="btn btn-text" href="#method">查看更新方式 <i aria-hidden="true">→</i></a>
         </div>
-        <dl class="hero-stats reveal" style="--d:300ms">
-          <div><dt>收录入口</dt><dd><span id="stat-total">31</span></dd></div>
-          <div><dt>公开月活</dt><dd><span id="stat-known">27</span><small> / 31</small></dd></div>
-          <div><dt>更新节奏</dt><dd>每日<small>08:15</small></dd></div>
+        <dl class="hero-stats reveal" style="--d:240ms">
+          <div><dt>收录入口</dt><dd id="stat-total">31</dd></div>
+          <div><dt>公开月活</dt><dd><span id="stat-known">27</span><small>/ 31</small></dd></div>
+          <div><dt>更新节奏</dt><dd class="stat-word">每日 <small>08:15</small></dd></div>
         </dl>
       </div>
 
-      <div class="hero-visual reveal" style="--d:120ms" aria-label="入口轨道索引盘">
-        <div class="orb-wrap">
-          <div class="orb-meta"><span class="live-dot" aria-hidden="true"></span>LIVE INDEX<span>31 NODES</span></div>
-          <div class="observatory" id="observatory">
-            <div class="orbit-stage" id="orbit-stage">
-              <div class="ring ring-1" aria-hidden="true"></div>
-              <div class="ring ring-2" aria-hidden="true"></div>
-              <div class="ring ring-3" aria-hidden="true"></div>
-              <div class="ring ring-ticks" aria-hidden="true"></div>
-              <div class="orbit-nodes" id="orbit-nodes"></div>
-              <div class="orb-center"><span class="orb-num" id="orb-count">31</span><span class="orb-label">ENTRIES</span><span class="orb-sub">每日记录</span></div>
-            </div>
-          </div>
-          <div class="orb-readout" id="orb-readout" aria-live="polite"><span>悬停或聚焦头像 查看入口</span></div>
-        </div>
-      </div>
+      <aside class="snapshot reveal" style="--d:140ms" aria-label="每日月活快照">
+        <header class="snap-head">
+          <div><span class="kicker">DAILY SNAPSHOT</span><h2 class="snap-title">今日月活快照</h2></div>
+          <span class="live"><i aria-hidden="true"></i>LIVE</span>
+        </header>
+        <div id="snapshot-list" class="snap-list"></div>
+        <footer class="snap-foot"><span>上次更新 <b id="snap-date">—</b></span><span>数据来自 t.me 公开页</span></footer>
+      </aside>
     </div>
   </section>
 
-  <section class="section directory" id="directory">
+  <section class="directory" id="directory">
     <div class="wrap">
       <header class="section-head reveal">
-        <div>
-          <p class="kicker">INDEX 01 / 目录</p>
-          <h2>全部入口</h2>
-        </div>
-        <p class="section-lede">按月活从高到低铺开。每个入口都有直达链接、公开月活和最主要的两个收益参数。</p>
+        <div><p class="kicker">INDEX / 31 ENTRIES</p><h2>全部入口</h2></div>
+        <p class="section-lede">从头部引擎到新出现的小入口，全部放在一张清单里。支持搜索、按梯队筛选，也可以改排序。</p>
       </header>
 
       <div class="toolbar reveal" role="search">
@@ -92,8 +81,7 @@
           <input id="search" type="search" placeholder="搜索名称或 @handle" autocomplete="off" aria-label="搜索入口">
         </label>
         <div class="filter-group" id="filters" role="tablist" aria-label="按梯队筛选"></div>
-        <label class="sort-box">
-          <span>排序</span>
+        <label class="sort-box"><span>排序</span>
           <select id="sort" aria-label="排序方式">
             <option value="mau">月活从高到低</option>
             <option value="invite">直邀从高到低</option>
@@ -103,67 +91,59 @@
         </label>
       </div>
 
-      <div id="featured" class="featured" aria-label="月活前三"></div>
-
-      <div class="list-meta reveal">
-        <p><span class="meta-rule"></span><span id="result-text">31 个入口</span></p>
-        <p class="meta-note">月活为约数 单位为万</p>
-      </div>
+      <div class="meta-row reveal"><p><span id="result-text">31 个入口</span></p><p>月活为约数 单位万</p></div>
       <div id="grid" class="grid" aria-live="polite"></div>
       <div id="empty" class="empty" hidden>
         <span class="empty-index">∅</span>
-        <h3>没有找到匹配的入口</h3>
-        <p>可以换一个关键词，或者清空筛选。</p>
+        <h3>没有匹配的入口</h3>
+        <p>换一个关键词，或者清空筛选。</p>
         <button class="btn btn-primary" id="reset-filters" type="button">清空筛选</button>
       </div>
     </div>
   </section>
 
-  <section class="terrain" id="terrain">
+  <section class="insights" id="rank">
     <div class="wrap">
-      <header class="terrain-head reveal">
-        <div>
-          <p class="kicker light">INDEX 02 / 月活地形</p>
-          <h2>月活地形</h2>
-        </div>
-        <p>公开月活的分布并不平均。头部约占三分之一，长尾仍在持续出现。未显示月活的入口单列，不用猜测补齐。</p>
+      <header class="section-head reveal">
+        <div><p class="kicker">ACTIVE READERS / MONTH</p><h2>月活排行</h2></div>
+        <p class="section-lede">只看公开月活。未公开的入口单列，不用猜测补齐，也不混入排名。</p>
       </header>
-      <div class="terrain-grid">
-        <aside class="tier-list reveal" aria-label="月活梯队">
-          <div class="tier-row" data-tier="head"><span class="tier-name">头部</span><strong id="tier-head">11</strong><span class="tier-rule"></span><span class="tier-desc">≥ 100 万</span></div>
-          <div class="tier-row" data-tier="core"><span class="tier-name">中坚</span><strong id="tier-core">9</strong><span class="tier-rule"></span><span class="tier-desc">20 – 100 万</span></div>
-          <div class="tier-row" data-tier="sprout"><span class="tier-name">新芽</span><strong id="tier-sprout">7</strong><span class="tier-rule"></span><span class="tier-desc">&lt; 20 万</span></div>
-          <div class="tier-row" data-tier="hidden"><span class="tier-name">未公开</span><strong id="tier-hidden">4</strong><span class="tier-rule"></span><span class="tier-desc">t.me 未显示</span></div>
-        </aside>
+      <div class="insights-grid">
         <div class="ranking reveal" id="ranking" aria-label="月活排行前八"></div>
+        <aside class="insights-side reveal" style="--d:100ms">
+          <div class="tier-card">
+            <p class="kicker">TIER OVERVIEW</p>
+            <div class="tier-row" data-tier="head"><span>头部</span><strong id="tier-head">11</strong><small>≥ 100 万</small></div>
+            <div class="tier-row" data-tier="core"><span>中坚</span><strong id="tier-core">9</strong><small>20 – 100 万</small></div>
+            <div class="tier-row" data-tier="sprout"><span>新芽</span><strong id="tier-sprout">7</strong><small>&lt; 20 万</small></div>
+            <div class="tier-row" data-tier="hidden"><span>未公开</span><strong id="tier-hidden">4</strong><small>t.me 未显示</small></div>
+          </div>
+          <div class="update-card">
+            <span class="kicker">AUTOMATION</span>
+            <p>GitHub Actions 每天 08:15 自动抓取公开月活，写入历史并提交。</p>
+            <a href="https://github.com/352388732/telegram-search-atlas/actions/workflows/update-stats.yml" target="_blank" rel="noopener">查看更新记录 <i aria-hidden="true">↗</i></a>
+          </div>
+        </aside>
       </div>
-      <p class="terrain-foot">月活取 t.me 公开页 monthly users；不把四个未公开入口计入排名。</p>
     </div>
   </section>
 
-  <section class="section method" id="method">
-    <div class="wrap method-grid">
-      <div class="method-copy reveal">
-        <p class="kicker">INDEX 03 / 数据方法</p>
-        <h2>每日自动<br>更新</h2>
-        <p class="method-lede">数据不需要人工誊抄。GitHub Actions 每天北京时间 08:15 运行一次更新脚本，读取每个机器人 t.me 页面的公开月活，追加到历史文件，再自动提交回仓库。</p>
-        <a class="btn btn-primary magnetic" href="https://github.com/352388732/telegram-search-atlas/actions/workflows/update-stats.yml" target="_blank" rel="noopener">查看 GitHub Action <i aria-hidden="true">↗</i></a>
-        <dl class="method-stats">
-          <div><dt>上次更新</dt><dd id="last-update">2026.12.24</dd></div>
-          <div><dt>已记录</dt><dd><span id="history-days">1</span><small>天</small></dd></div>
-        </dl>
-      </div>
-      <div class="method-board reveal" style="--d:120ms">
-        <ol class="steps">
-          <li><span>01</span><div><h3>读取入口</h3><p>从 <code>data/bots.json</code> 读取 31 个主用户名，别名不重复计入。</p></div></li>
-          <li><span>02</span><div><h3>访问公开页</h3><p>请求 <code>https://t.me/&lt;username&gt;</code>，不登录、不调用私有接口。</p></div></li>
-          <li><span>03</span><div><h3>解析与留存</h3><p>提取页面里的 <code>monthly users</code>，写入当日数值与历史序列。</p></div></li>
-          <li><span>04</span><div><h3>自动提交</h3><p>仅当数据发生变化时提交 <code>stats.json</code> 与 <code>history.json</code>。</p></div></li>
-        </ol>
-        <div class="method-note">
-          <span class="note-mark">!</span>
-          <p>feimi、全球搜、达摩索引、搜罗 在 t.me 页面不显示月活，固定标记为“未公开”，不编造数字。</p>
-        </div>
+  <section class="method" id="method">
+    <div class="wrap">
+      <header class="method-head reveal">
+        <div><p class="kicker">HOW IT WORKS</p><h2>每日自动更新</h2></div>
+        <p>数据不靠手工抄写。每天一次 GitHub Actions，把每个机器人 t.me 页面上公开的 monthly users 读取下来，追加到历史，再自动提交回仓库。</p>
+      </header>
+      <ol class="steps reveal">
+        <li><span>01</span><h3>读取入口</h3><p>从 <code>data/bots.json</code> 取 31 个主用户名，别名不重复计入。</p></li>
+        <li><span>02</span><h3>访问公开页</h3><p>请求 <code>t.me/&lt;username&gt;</code>，不登录，不碰私有接口。</p></li>
+        <li><span>03</span><h3>解析月活</h3><p>读取页面里的 <code>monthly users</code>，写入 <code>stats.json</code> 与历史。</p></li>
+        <li><span>04</span><h3>自动提交</h3><p>写入当日快照并自动提交，Pages 随之刷新，无需手动部署。</p></li>
+      </ol>
+      <div class="method-bottom reveal">
+        <div><span>上次更新</span><b id="last-update">—</b></div>
+        <div><span>已记录</span><b><span id="history-days">1</span><small>天</small></b></div>
+        <p>Feimi、全球搜、达摩索引、搜罗 在 t.me 页面不显示月活，固定保留“未公开”。</p>
       </div>
     </div>
   </section>
@@ -171,23 +151,19 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <div class="footer-brand">
+    <a class="brand footer-brand" href="#top" aria-label="回到顶部">
       <span class="brand-seal small" aria-hidden="true">索</span>
-      <div><b>检索志</b><span>Telegram 中文搜索导航</span></div>
-    </div>
-    <p class="footer-copy">公开数据 每日更新 持续记录</p>
+      <span class="brand-text"><b>Search Atlas</b><small>Telegram 搜索导航</small></span>
+    </a>
+    <p>公开数据 · 每日更新 · 持续记录</p>
     <div class="footer-links">
       <a href="#top">回到页首 ↑</a>
       <a href="https://github.com/352388732/telegram-search-atlas" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="https://t.me/shsou" target="_blank" rel="noopener">数据来源 t.me ↗</a>
     </div>
   </div>
 </footer>
 
-<noscript>
-  <div class="noscript">此页面需要启用 JavaScript 才能展示 31 个入口。</div>
-</noscript>
-
+<noscript><div class="noscript">此页面需要启用 JavaScript 才能展示 31 个入口。</div></noscript>
 <script src="data/bots.js"></script>
 <script src="assets/js/app.js"></script>
 </body>

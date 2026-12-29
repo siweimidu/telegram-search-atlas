@@ -45,7 +45,7 @@ GitHub Actions 在每天 `08:17 Asia/Shanghai`（`17 0 * * *` UTC）执行：
 python scripts/update_stats.py
 ```
 
-脚本逐个访问 `https://t.me/<tg_username>`，解析页面中的 `monthly users`，与上一天比较并写入 `data/stats.json` 与 `data/history.json`。当入口页面不显示月活（Feimi、全球搜、达摩索引、搜罗）或请求失败时保留上一次的可用数字并标记状态，不会填入虚构数据。
+脚本逐个访问 `https://t.me/<tg_username>`，解析页面中的 `monthly users`，与上一天比较并写入 `data/stats.json` 与 `data/history.json`，随后由 Action 提交当日快照。当入口页面不显示月活（Feimi、全球搜、达摩索引、搜罗）或请求失败时保留上一次的可用数字并标记状态，不会填入虚构数据。
 
 也可以在 Actions 页面手动运行：
 
