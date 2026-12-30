@@ -135,10 +135,20 @@
   }
 
   function entryCard(s) {
+    const bits = [String(s.line || '').replace(/[。.]+$/, '') + '。'];
+    const rules = [];
+    if (s.stats.l2 && s.stats.l2 !== '—' && s.stats.l2 !== '未公开') rules.push('二级邀请 ' + s.stats.l2);
+    if (s.stats.l1 && s.stats.l1 !== '—' && s.stats.l1 !== '未公开') rules.push('一级搜索 ' + s.stats.l1);
+    if (s.stats.l2s && s.stats.l2s !== '—' && s.stats.l2s !== '未公开') rules.push('二级搜索 ' + s.stats.l2s);
+    if (s.stats.group && s.stats.group !== '—' && s.stats.group !== '未公开') rules.push('群内搜索 ' + s.stats.group);
+    const cap = s.stats.cap || '';
+    if (cap && cap !== '—' && cap !== '未公开' && /[\$\d提现满仅抵实际按]/.test(cap)) rules.push(cap.charAt(0) === '$' ? '封顶 ' + cap : cap);
+    if (rules.length) bits.push(rules.join(' · ') + '。');
+    const detail = bits.join('');
     return '<a class="entry-card" data-tier="' + esc(s.tier) + '" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="' + esc(s.name + ' 打开 Telegram 机器人') + '">'
       + '<div class="entry-top"><span class="entry-rank">' + String(s.rank).padStart(2, '0') + '</span><span class="entry-tier">' + (TIER_LABELS[s.tier] || '未公开') + '</span><span class="entry-arrow" aria-hidden="true">↗</span></div>'
-      + '<div class="entry-main"><img class="entry-icon" src="' + esc(s.icon) + '" alt="" loading="lazy" width="49" height="49"><div class="entry-title"><h3>' + esc(s.name) + '</h3><p>' + esc(s.handle) + '</p></div></div>'
-      + '<p class="entry-line">' + esc(s.line) + '</p>'
+      + '<div class="entry-main"><img class="entry-icon" src="' + esc(s.icon) + '" alt="" loading="lazy" width="56" height="56"><div class="entry-title"><h3>' + esc(s.name) + '</h3><p>' + esc(s.handle) + '</p></div></div>'
+      + '<p class="entry-line">' + esc(detail) + '</p>'
       + '<div class="entry-stats"><div><span>月活</span>' + wanMark(s.monthly_users) + '</div><div><span>直邀</span>' + statMark(s.stats.direct) + '</div><div><span>月被动</span>' + statMark(s.stats.passive) + '</div></div>'
       + '</a>';
   }
