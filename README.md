@@ -1,6 +1,6 @@
-# 检索志 Telegram 中文搜索导航
+# 电报搜索机器人导航
 
-一个面向 Telegram 中文搜索机器人的导航站。收录 31 个入口，展示直接邀请、二级邀请、一级搜索、二级搜索、群内搜索和每月搜索被动收益；月活每天由 GitHub Actions 自动读取 `t.me` 公开页并写入历史。
+一个面向 Telegram 中文搜索机器人的杂志式导航站。收录 31 个入口，展示直接邀请、二级邀请、一级搜索、二级搜索、群内搜索和每月搜索被动收益；月活每天由 GitHub Actions 自动读取 `t.me` 公开页并写入历史。
 
 - 站点地址：https://siweimidu.github.io/telegram-search-atlas/
 - 源码仓库：https://github.com/siweimidu/telegram-search-atlas
@@ -8,16 +8,17 @@
 
 ## 设计
 
-- 视觉：暖纸色档案风格、朱砂强调、Noto Serif SC 大标题、Noto Sans SC 正文
-- 交互：弹性回弹的轨道索引盘、悬停读数、筛选与排序、卡片头像弹性放大
-- 字体：自托管 Noto Serif SC / Noto Sans SC 子集，避免外部字体请求
+- 视觉：杂志式编辑设计，暖纸纹理、超大宋体标题、拍立得拼贴封面、数据小票、深色速读卡、图文数据图卡与侧栏批注
+- 交互：Q弹回弹悬停、数据条生长、筛选与排序、卡片头像弹性放大、阅读进度
+- 字体：自托管 Newsreader / Poppins / Noto Serif SC / Noto Sans SC 子集，避免外部字体请求
 - 无障碍：键盘可达、`prefers-reduced-motion` 兼容、高对比正文
 
 ## 页面结构
 
-- `index.html`：首页（首屏、全部入口、月活地形、数据方法）
+- `index.html`：首页（拼贴封面、开篇、30 秒速读、月活图景、全部入口、数据方法）
 - `assets/css/main.css`：全部样式
-- `assets/js/app.js`：数据合并、筛选、搜索、排序、轨道索引盘、动效
+- `assets/js/app.js`：数据合并、封面快照、筛选、搜索、排序、图卡与阅读进度
+- `assets/brand-mark.svg` / `assets/favicon.svg`：罗盘星 SVG 标志
 - `assets/icons/`：31 个机器人图标
 - `assets/fonts/`：字体子集
 - `data/bots.json`：31 个入口的静态资料与推荐链接
@@ -39,7 +40,7 @@ python -m http.server 8765
 
 ## 每日更新
 
-GitHub Actions 在每天 `08:17 Asia/Shanghai`（`17 0 * * *` UTC）执行：
+GitHub Actions 在每天 `08:15 Asia/Shanghai`（`15 0 * * *` UTC）执行：
 
 ```bash
 python scripts/update_stats.py

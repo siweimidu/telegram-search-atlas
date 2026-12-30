@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Search Atlas · Telegram 搜索导航</title>
-<meta name="description" content="31 个 Telegram 中文搜索机器人的清晰目录。按月活排序，每日自动更新公开数据。">
-<meta name="theme-color" content="#FAF9F5">
-<meta property="og:title" content="Search Atlas · Telegram 搜索导航">
-<meta property="og:description" content="31 个 Telegram 中文搜索机器人的清晰目录。按月活排序，每日自动更新公开数据。">
+<meta name="color-scheme" content="light">
+<title>电报搜索机器人导航</title>
+<meta name="description" content="31 个电报中文搜索机器人的导航目录。每日读取 t.me 公开月活，保留历史，按月活与收益规则整理。">
+<meta name="theme-color" content="#F7F2E9">
+<meta property="og:title" content="电报搜索机器人导航">
+<meta property="og:description" content="31 个电报中文搜索机器人的导航目录。每日读取 t.me 公开月活，保留历史。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://siweimidu.github.io/telegram-search-atlas/">
 <meta property="og:image" content="https://siweimidu.github.io/telegram-search-atlas/assets/og-cover.png">
@@ -19,19 +20,24 @@
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+<div class="reading-progress" aria-hidden="true"><i id="readingBar"></i></div>
 <a class="skip-link" href="#directory">跳到全部入口</a>
 
-<header class="site-header" id="top">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="Search Atlas 首页">
-      <span class="brand-seal" aria-hidden="true">索</span>
-      <span class="brand-text"><b>Search Atlas</b><small>检索导航</small></span>
+<header class="masthead">
+  <div class="mast-in">
+    <a class="brand" href="#top" aria-label="电报搜索机器人导航 首页">
+      <img class="brand-mark" src="assets/brand-mark.svg" alt="" width="28" height="28">
+      <span class="brand-cn">电报搜索机器人导航</span>
+      <span class="brand-rule" aria-hidden="true"></span>
+      <span class="brand-en">SEARCH ATLAS<br>DAILY INDEX</span>
     </a>
-    <nav class="site-nav" aria-label="主导航">
+    <nav class="top-nav" aria-label="主导航">
+      <a href="#opening">导读</a>
+      <a href="#atlas">图景</a>
       <a href="#directory">全部入口</a>
-      <a href="#rank">月活排行</a>
-      <a href="#method">数据方法</a>
+      <a href="#method">数据</a>
     </nav>
+    <span class="issue-no">NO. 01<br>2026.12.30</span>
     <a class="github-btn" href="https://github.com/siweimidu/telegram-search-atlas" target="_blank" rel="noopener" aria-label="打开此项目的 GitHub 仓库">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.12.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.43-2.22 1.15-3-.12-.28-.5-1.42.1-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.6 1.54.22 2.68.1 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.5.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
       <span>GitHub</span><i aria-hidden="true">↗</i>
@@ -40,98 +46,158 @@
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow reveal"><span></span>SEARCH DIRECTORY <b>2026</b></p>
-        <h1 class="reveal" style="--d:60ms">Telegram <span>搜索导航</span></h1>
-        <p class="hero-lede reveal" style="--d:120ms">31 个中文搜索机器人的清晰目录。按月活排序，每日读取公开页面并保留历史。一个入口的流量与规则，在这里一眼看清。</p>
-        <div class="hero-actions reveal" style="--d:180ms">
-          <a class="btn btn-primary magnetic" href="#directory"><span>浏览全部入口</span><i aria-hidden="true">↘</i></a>
-          <a class="btn btn-text" href="#method">查看更新方式 <i aria-hidden="true">→</i></a>
-        </div>
-        <dl class="hero-stats reveal" style="--d:240ms">
-          <div><dt>收录入口</dt><dd id="stat-total">31</dd></div>
-          <div><dt>公开月活</dt><dd><span id="stat-known">27</span><small>/ 31</small></dd></div>
-          <div><dt>更新节奏</dt><dd class="stat-word">每日 <small>08:15</small></dd></div>
-        </dl>
+  <section class="cover" id="top">
+    <div class="cover-in">
+      <div class="cover-copy">
+        <p class="eyebrow reveal"><span></span>搜索目录 <b>·</b> 31 个入口 <b>·</b> 每日更新</p>
+        <h1 class="reveal" style="--d:60ms"><span class="h1-top">电报搜索</span><span class="h1-big">机器人导航</span></h1>
+        <p class="cover-lede reveal" style="--d:120ms">把 31 个 Telegram 中文搜索机器人放进同一张图。谁在增长，谁在守成，谁还没有公开月活，一眼看清。</p>
+        <p class="cover-byline reveal" style="--d:180ms">Search Atlas 编辑室 <span></span> 数据特辑 <span></span> 每日 08:15 更新</p>
+        <div class="cover-tags reveal" style="--d:220ms"><span>全部入口</span><span>按月活排序</span><span>自动记录</span></div>
       </div>
 
-      <aside class="snapshot reveal" style="--d:140ms" aria-label="每日月活快照">
-        <header class="snap-head">
-          <div><span class="kicker">DAILY SNAPSHOT</span><h2 class="snap-title">今日月活快照</h2></div>
-          <span class="live"><i aria-hidden="true"></i>LIVE</span>
-        </header>
-        <div id="snapshot-list" class="snap-list"></div>
-        <footer class="snap-foot"><span>上次更新 <b id="snap-date">—</b></span><span>数据来自 t.me 公开页</span></footer>
+      <div class="cover-art reveal" style="--d:100ms" aria-label="月活前三拼贴">
+        <div class="art-disc" aria-hidden="true"></div>
+        <figure class="clip clip-a">
+          <div class="clip-visual"><img id="cover-icon-1" src="assets/icons/kuai.jpg" alt="" width="200" height="200"></div>
+          <figcaption><span class="clip-rank">01</span><b id="cover-name-1">快搜</b><small id="cover-wan-1">约 702 万月活</small></figcaption>
+        </figure>
+        <figure class="clip clip-b">
+          <div class="clip-visual"><img id="cover-icon-2" src="assets/icons/antseek.png" alt="" width="200" height="200"></div>
+          <figcaption><span class="clip-rank">02</span><b id="cover-name-2">蚂蚁搜索</b><small id="cover-wan-2">约 330 万月活</small></figcaption>
+        </figure>
+        <figure class="clip clip-c">
+          <div class="clip-visual"><img id="cover-icon-3" src="assets/icons/jsjs.jpg" alt="" width="200" height="200"></div>
+          <figcaption><span class="clip-rank">03</span><b id="cover-name-3">极速极搜</b><small id="cover-wan-3">约 310 万月活</small></figcaption>
+        </figure>
+
+        <aside class="receipt" aria-label="数据小票">
+          <div class="receipt-top"><span>Search Atlas / 数据小票</span><span>NO.01</span></div>
+          <div class="receipt-row"><span>收录入口</span><b id="rc-total">31</b></div>
+          <div class="receipt-row"><span>公开月活</span><b id="rc-known">27</b></div>
+          <div class="receipt-row"><span>头部 / 中坚</span><b><span id="rc-head">11</span> / <span id="rc-core">9</span></b></div>
+          <div class="receipt-row"><span>新芽 / 未公开</span><b><span id="rc-sprout">7</span> / <span id="rc-hidden">4</span></b></div>
+          <div class="receipt-dash"></div>
+          <p>月活不是收益<br>只是注意力的刻度</p>
+          <div class="barcode" aria-hidden="true"></div>
+        </aside>
+      </div>
+    </div>
+    <div class="cover-foot">
+      <a href="#opening" class="scroll-cue">向下阅读 <span aria-hidden="true">↓</span></a>
+      <span>31 个入口 · 27 个公开月活 · 4 个未公开 · 每日 08:15 自动更新</span>
+    </div>
+  </section>
+
+  <section class="opening" id="opening" aria-label="开篇">
+    <div class="opening-inner">
+      <p class="lead reveal"><span class="dropcap">把</span>31 个 Telegram 中文搜索机器人放进同一张表，最先跳出来的不是谁最大，而是数字之间的落差。快搜、蚂蚁搜索、极速极搜三家拿走了最高的注意力，后面的名字则各自守着一块稳定的小地盘。</p>
+      <p class="reveal">我们保留每个入口的公开月活、直接邀请、二级邀请、一级搜索、二级搜索与群内搜索。它们不是同一套生意：有人卖的是搜索分成，有人卖的是拉新，有人把奖励压进广告投放，也有人至今不公开月活。</p>
+      <p class="reveal">这张导航不替任何平台背书。它只做三件事：把入口放在一起，把每天公开的月活留下来，把规则写清楚。剩下的判断，交给正在寻找坐标的人。</p>
+    </div>
+  </section>
+
+  <section class="quick-wrap" id="quick" aria-labelledby="quickTitle">
+    <div class="quick reveal">
+      <div class="quick-side">
+        <p class="kicker light">THE 30-SECOND VERSION</p>
+        <h2 id="quickTitle">30 秒<br>看懂全榜</h2>
+        <p>不想从头翻？先把这五件事记住。</p>
+      </div>
+      <ol class="quick-list">
+        <li><span>01</span><p><b>31 个入口里，27 个公开月活。</b>头部 11 个，中坚 9 个，新芽 7 个，4 个未公开。</p></li>
+        <li><span>02</span><p><b>前三名合计超过 1,300 万月活。</b>快搜、蚂蚁搜索、极速极搜在最前面，后面还有一串正在长大的小入口。</p></li>
+        <li><span>03</span><p><b>月活不是收益。</b>月活代表触达，直邀单价和搜索被动才是另一套坐标。</p></li>
+        <li><span>04</span><p><b>搜索收益有封顶。</b>海搜、SOSO、极速搜索 的月被动已按公开规则修正，图里标了星号。</p></li>
+        <li><span>05</span><p><b>每天都在记录。</b>GitHub Actions 每天 08:15 读取 t.me 公开页，写入历史并自动提交。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="atlas" id="atlas">
+    <div class="atlas-wrap">
+      <aside class="toc-col" aria-label="本页目录">
+        <p class="toc-cap">目录 / CONTENTS</p>
+        <ol>
+          <li><a href="#atlas-fig"><span>01</span>月活图景</a></li>
+          <li><a href="#directory"><span>02</span>全部入口</a></li>
+          <li><a href="#method"><span>03</span>数据方法</a></li>
+        </ol>
+        <p class="toc-note">31 个入口<br>27 个公开月活<br>每日 08:15 更新</p>
+      </aside>
+
+      <div class="atlas-main">
+        <p class="kicker reveal">DATA ATLAS / 图景</p>
+        <h2 class="atlas-title reveal">月活图景</h2>
+        <p class="lead reveal">公开月活的分布并不平均。头部约占三分之一，长尾仍在陆续出现。下面这张图只统计 t.me 页面上公开显示的月活，未公开的入口不参与排名。</p>
+
+        <figure class="figure reveal" id="atlas-fig">
+          <div class="fig-top"><span class="fig-num">图 1</span><h4>从 31 个入口到 27 个公开月活：样本是怎样留下的</h4></div>
+          <div class="fig-tiles">
+            <div class="fig-tile"><strong id="fig-total">31</strong><span>收录入口</span><small>全部唯一入口</small></div>
+            <div class="fig-tile"><strong id="fig-known">27</strong><span>公开月活</span><small>t.me 页面可见</small></div>
+            <div class="fig-tile"><strong id="fig-head">11</strong><span>头部入口</span><small>月活 ≥ 100 万</small></div>
+            <div class="fig-tile accent"><strong id="fig-hidden">4</strong><span>未公开</span><small>不参与月活排名</small></div>
+          </div>
+          <div class="fig-bars" id="atlas-bars" aria-label="月活排行前八"></div>
+          <figcaption>月活取 t.me 公开页 monthly users，单位为约数万。未公开月活的入口不编造、不补齐，完整历史见仓库 data/history.json。</figcaption>
+        </figure>
+
+        <div class="pull reveal">
+          <p>月活只是注意力的刻度，不是收益的证明。</p>
+          <cite>Search Atlas 编辑室</cite>
+        </div>
+      </div>
+
+      <aside class="rail" aria-label="侧栏数据">
+        <div class="rail-card">
+          <p class="rail-cap">样本 / SAMPLE</p>
+          <div class="rail-big"><span id="rail-known">27</span><small>个公开月活</small></div>
+          <ul class="rail-list">
+            <li><span>收录入口</span><b id="rail-total">31</b></li>
+            <li><span>头部 ≥ 100 万</span><b id="rail-head">11</b></li>
+            <li><span>中坚 20 – 100 万</span><b id="rail-core">9</b></li>
+            <li><span>新芽 &lt; 20 万</span><b id="rail-sprout">7</b></li>
+            <li><span>月活未公开</span><b id="rail-hidden">4</b></li>
+          </ul>
+        </div>
+        <div class="rail-quote">
+          <p class="rail-cap">读榜说明</p>
+          <blockquote>月活高不等于收益高，搜索收益还要看单价、封顶与结算规则。</blockquote>
+          <cite>数据只做公开信息索引</cite>
+        </div>
+        <div class="rail-warn">
+          <p class="rail-cap">观察 / WATCH</p>
+          <strong>四个入口<br>没有公开月活</strong>
+          <p>Feimi、全球搜、达摩索引、搜罗。它们保留在目录里，但不参与排名。</p>
+        </div>
       </aside>
     </div>
   </section>
 
   <section class="directory" id="directory">
-    <div class="wrap">
+    <div class="directory-wrap">
       <header class="section-head reveal">
-        <div><p class="kicker">INDEX / 31 ENTRIES</p><h2>全部入口</h2></div>
-        <p class="section-lede">从头部引擎到新出现的小入口，全部放在一张清单里。支持搜索、按梯队筛选，也可以改排序。</p>
+        <div><p class="kicker">DIRECTORY / 31 ENTRIES</p><h2>全部入口</h2></div>
+        <p class="section-lede">从头部引擎到刚出现的小入口，全部放在一张清单里。支持搜索、按梯队筛选，也可以改排序。</p>
       </header>
 
       <div class="toolbar reveal" role="search">
-        <label class="search-box">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="m16.2 16.2 4.4 4.4"/></svg>
-          <input id="search" type="search" placeholder="搜索名称或 @handle" autocomplete="off" aria-label="搜索入口">
-        </label>
+        <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="m16.2 16.2 4.4 4.4"/></svg><input id="search" type="search" placeholder="搜索名称或 @handle" autocomplete="off" aria-label="搜索入口"></label>
         <div class="filter-group" id="filters" role="tablist" aria-label="按梯队筛选"></div>
-        <label class="sort-box"><span>排序</span>
-          <select id="sort" aria-label="排序方式">
-            <option value="mau">月活从高到低</option>
-            <option value="invite">直邀从高到低</option>
-            <option value="passive">月被动从高到低</option>
-            <option value="name">名称 A–Z</option>
-          </select>
-        </label>
+        <label class="sort-box"><span>排序</span><select id="sort" aria-label="排序方式"><option value="mau">月活从高到低</option><option value="invite">直邀从高到低</option><option value="passive">月被动从高到低</option><option value="name">名称 A–Z</option></select></label>
       </div>
 
-      <div class="meta-row reveal"><p><span id="result-text">31 个入口</span></p><p>月活为约数 单位万</p></div>
+      <div class="meta-row reveal"><p><span id="result-text">31 个入口</span></p><p>月活为约数 单位万 · 图标来自各机器人 t.me 页</p></div>
       <div id="grid" class="grid" aria-live="polite"></div>
-      <div id="empty" class="empty" hidden>
-        <span class="empty-index">∅</span>
-        <h3>没有匹配的入口</h3>
-        <p>换一个关键词，或者清空筛选。</p>
-        <button class="btn btn-primary" id="reset-filters" type="button">清空筛选</button>
-      </div>
-    </div>
-  </section>
-
-  <section class="insights" id="rank">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <div><p class="kicker">ACTIVE READERS / MONTH</p><h2>月活排行</h2></div>
-        <p class="section-lede">只看公开月活。未公开的入口单列，不用猜测补齐，也不混入排名。</p>
-      </header>
-      <div class="insights-grid">
-        <div class="ranking reveal" id="ranking" aria-label="月活排行前八"></div>
-        <aside class="insights-side reveal" style="--d:100ms">
-          <div class="tier-card">
-            <p class="kicker">TIER OVERVIEW</p>
-            <div class="tier-row" data-tier="head"><span>头部</span><strong id="tier-head">11</strong><small>≥ 100 万</small></div>
-            <div class="tier-row" data-tier="core"><span>中坚</span><strong id="tier-core">9</strong><small>20 – 100 万</small></div>
-            <div class="tier-row" data-tier="sprout"><span>新芽</span><strong id="tier-sprout">7</strong><small>&lt; 20 万</small></div>
-            <div class="tier-row" data-tier="hidden"><span>未公开</span><strong id="tier-hidden">4</strong><small>t.me 未显示</small></div>
-          </div>
-          <div class="update-card">
-            <span class="kicker">AUTOMATION</span>
-            <p>GitHub Actions 每天 08:15 自动抓取公开月活，写入历史并提交。</p>
-            <a href="https://github.com/siweimidu/telegram-search-atlas/actions/workflows/update-stats.yml" target="_blank" rel="noopener">查看更新记录 <i aria-hidden="true">↗</i></a>
-          </div>
-        </aside>
-      </div>
+      <div id="empty" class="empty" hidden><span class="empty-index">∅</span><h3>没有匹配的入口</h3><p>换一个关键词，或者清空筛选。</p><button class="btn btn-primary" id="reset-filters" type="button">清空筛选</button></div>
     </div>
   </section>
 
   <section class="method" id="method">
-    <div class="wrap">
+    <div class="method-wrap">
       <header class="method-head reveal">
-        <div><p class="kicker">HOW IT WORKS</p><h2>每日自动更新</h2></div>
+        <div><p class="kicker">METHOD / 数据方法</p><h2>每日自动更新</h2></div>
         <p>数据不靠手工抄写。每天一次 GitHub Actions，把每个机器人 t.me 页面上公开的 monthly users 读取下来，追加到历史，再自动提交回仓库。</p>
       </header>
       <ol class="steps reveal">
@@ -143,26 +209,20 @@
       <div class="method-bottom reveal">
         <div><span>上次更新</span><b id="last-update">—</b></div>
         <div><span>已记录</span><b><span id="history-days">1</span><small>天</small></b></div>
-        <p>Feimi、全球搜、达摩索引、搜罗 在 t.me 页面不显示月活，固定保留“未公开”。</p>
+        <div><span>下次运行</span><b>08:15<small>北京时间</small></b></div>
+        <p>Feimi、全球搜、达摩索引、搜罗 在 t.me 页面不显示月活，固定标记为“未公开”，不编造数字。</p>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <a class="brand footer-brand" href="#top" aria-label="回到顶部">
-      <span class="brand-seal small" aria-hidden="true">索</span>
-      <span class="brand-text"><b>Search Atlas</b><small>Telegram 搜索导航</small></span>
-    </a>
-    <p>公开数据 · 每日更新 · 持续记录</p>
-    <div class="footer-links">
-      <a href="#top">回到页首 ↑</a>
-      <a href="https://github.com/siweimidu/telegram-search-atlas" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
+  <div class="footer-in">
+    <div class="footer-brand"><img src="assets/brand-mark.svg" alt="" width="24" height="24"><b>电报搜索机器人导航</b><small>SEARCH ATLAS</small></div>
+    <p>公开数据 · 每日更新 · 只做索引</p>
+    <div class="footer-links"><a href="#top">回到页首 ↑</a><a href="https://github.com/siweimidu/telegram-search-atlas" target="_blank" rel="noopener">GitHub ↗</a><a href="https://github.com/siweimidu/telegram-search-atlas/actions/workflows/update-stats.yml" target="_blank" rel="noopener">更新记录 ↗</a></div>
   </div>
 </footer>
-
 <noscript><div class="noscript">此页面需要启用 JavaScript 才能展示 31 个入口。</div></noscript>
 <script src="data/bots.js"></script>
 <script src="assets/js/app.js"></script>

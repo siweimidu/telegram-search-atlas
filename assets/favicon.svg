@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#A43D22"/>
-  <rect x="7" y="7" width="50" height="50" rx="3" fill="none" stroke="#F4EADB" stroke-width="1.5" opacity=".55"/>
-  <text x="32" y="45" text-anchor="middle" font-family="Songti SC, STSong, SimSun, serif" font-size="38" font-weight="700" fill="#F4EADB">索</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="电报搜索机器人导航">
+  <defs>
+    <linearGradient id="fav-bg" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B241D"/>
+      <stop offset="1" stop-color="#14110E"/>
+    </linearGradient>
+    <linearGradient id="fav-star" x1="14" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0A27F"/>
+      <stop offset=".55" stop-color="#D46D49"/>
+      <stop offset="1" stop-color="#B24D2D"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#fav-bg)"/>
+  <circle cx="52" cy="12" r="18" fill="#C85F3A" opacity=".14"/>
+  <path d="M32 7.2c1.7 12.4 7.1 20.1 21.7 25.2C39.1 37.5 33.7 45.2 32 57.6 30.3 45.2 24.9 37.5 10.3 32.4 24.9 27.3 30.3 19.6 32 7.2Z" fill="url(#fav-star)"/>
+  <circle cx="32" cy="32.4" r="5.8" fill="#F7F2E9"/>
+  <circle cx="32" cy="32.4" r="2.35" fill="#9F4528"/>
 </svg>

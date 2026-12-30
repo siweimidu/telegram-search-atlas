@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="电报搜索机器人导航">
+  <defs>
+    <linearGradient id="atlas-star" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DF7A55"/>
+      <stop offset=".56" stop-color="#C85F3A"/>
+      <stop offset="1" stop-color="#A84A2A"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 2.8c1.5 10.4 5.9 16.9 18.2 21.2C29.9 28.3 25.5 34.8 24 45.2 22.5 34.8 18.1 28.3 5.8 24 18.1 19.7 22.5 13.2 24 2.8Z" fill="url(#atlas-star)"/>
+  <circle cx="24" cy="24" r="5.1" fill="#F7F2E9"/>
+  <circle cx="24" cy="24" r="2.05" fill="#A84A2A"/>
+</svg>
