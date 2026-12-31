@@ -4,15 +4,24 @@
       <stop stop-color="#2B241D"/>
       <stop offset="1" stop-color="#14110E"/>
     </linearGradient>
-    <linearGradient id="fav-star" x1="14" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F0A27F"/>
-      <stop offset=".55" stop-color="#D46D49"/>
-      <stop offset="1" stop-color="#B24D2D"/>
+    <linearGradient id="fav-ring" x1="14" y1="13" x2="42" y2="41" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EC"/>
+      <stop offset="1" stop-color="#E6D8BF"/>
+    </linearGradient>
+    <linearGradient id="fav-wing" x1="19" y1="20" x2="36" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5A67E"/>
+      <stop offset=".55" stop-color="#E07A52"/>
+      <stop offset="1" stop-color="#C85F3A"/>
+    </linearGradient>
+    <linearGradient id="fav-fin" x1="23" y1="25" x2="34" y2="33" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D06B45"/>
+      <stop offset="1" stop-color="#A84A2A"/>
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="15" fill="url(#fav-bg)"/>
   <circle cx="52" cy="12" r="18" fill="#C85F3A" opacity=".14"/>
-  <path d="M32 7.2c1.7 12.4 7.1 20.1 21.7 25.2C39.1 37.5 33.7 45.2 32 57.6 30.3 45.2 24.9 37.5 10.3 32.4 24.9 27.3 30.3 19.6 32 7.2Z" fill="url(#fav-star)"/>
-  <circle cx="32" cy="32.4" r="5.8" fill="#F7F2E9"/>
-  <circle cx="32" cy="32.4" r="2.35" fill="#9F4528"/>
+  <circle cx="27.6" cy="26.6" r="13" fill="none" stroke="url(#fav-ring)" stroke-width="4"/>
+  <path d="M36.79 35.79 49.2 48.2" fill="none" stroke="url(#fav-ring)" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M35.85 21.01 19.71 27.46 23.44 30.31Z" fill="url(#fav-wing)" stroke="url(#fav-wing)" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M35.85 21.01 23.44 30.31 25.74 32.05Z" fill="url(#fav-fin)" stroke="url(#fav-fin)" stroke-width="1" stroke-linejoin="round"/>
 </svg>

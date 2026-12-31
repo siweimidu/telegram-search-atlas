@@ -1,12 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="电报搜索机器人导航">
   <defs>
-    <linearGradient id="atlas-star" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#DF7A55"/>
-      <stop offset=".56" stop-color="#C85F3A"/>
-      <stop offset="1" stop-color="#A84A2A"/>
+    <linearGradient id="tb-ring" x1="9" y1="7" x2="40" y2="41" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B2F25"/>
+      <stop offset="1" stop-color="#16110D"/>
+    </linearGradient>
+    <linearGradient id="tb-wing" x1="13" y1="15" x2="28" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E88D62"/>
+      <stop offset=".55" stop-color="#D0673F"/>
+      <stop offset="1" stop-color="#B04B2A"/>
+    </linearGradient>
+    <linearGradient id="tb-fin" x1="17" y1="18" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C85F3A"/>
+      <stop offset="1" stop-color="#963E21"/>
     </linearGradient>
   </defs>
-  <path d="M24 2.8c1.5 10.4 5.9 16.9 18.2 21.2C29.9 28.3 25.5 34.8 24 45.2 22.5 34.8 18.1 28.3 5.8 24 18.1 19.7 22.5 13.2 24 2.8Z" fill="url(#atlas-star)"/>
-  <circle cx="24" cy="24" r="5.1" fill="#F7F2E9"/>
-  <circle cx="24" cy="24" r="2.05" fill="#A84A2A"/>
+  <circle cx="20.6" cy="20.6" r="11.6" fill="none" stroke="url(#tb-ring)" stroke-width="3.6"/>
+  <path d="M28.8 28.8 40 40" fill="none" stroke="url(#tb-ring)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M27.96 15.51 13.56 21.27 16.89 23.81Z" fill="url(#tb-wing)" stroke="url(#tb-wing)" stroke-width=".9" stroke-linejoin="round"/>
+  <path d="M27.96 15.51 16.89 23.81 18.94 25.37Z" fill="url(#tb-fin)" stroke="url(#tb-fin)" stroke-width=".9" stroke-linejoin="round"/>
 </svg>
