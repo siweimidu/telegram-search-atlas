@@ -319,6 +319,7 @@ h2{font-family:var(--serif);font-size:clamp(2.5rem,4.2vw,3.8rem);line-height:1.1
   .cover-in{grid-template-columns:1fr;gap:18px;min-height:0}
   .cover-copy{padding-top:0}
   .cover-art{margin:8px auto 0;transform:none;height:560px;max-width:565px}
+  .art-disc{right:-20px;top:-40px;width:520px;height:520px}
   .quick{grid-template-columns:1fr;gap:25px;padding:32px 31px 28px}
   .quick-side{border-right:0;border-bottom:1px solid rgba(237,227,213,.17);padding:0 0 19px}
   .quick h2 br{display:none}
