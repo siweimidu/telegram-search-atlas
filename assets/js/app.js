@@ -147,7 +147,7 @@
     const detail = bits.join('');
     return '<a class="entry-card" data-tier="' + esc(s.tier) + '" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="' + esc(s.name + ' 打开 Telegram 机器人') + '">'
       + '<div class="entry-top"><span class="entry-rank">' + String(s.rank).padStart(2, '0') + '</span><span class="entry-tier">' + (TIER_LABELS[s.tier] || '未公开') + '</span><span class="entry-arrow" aria-hidden="true">↗</span></div>'
-      + '<div class="entry-main"><img class="entry-icon" src="' + esc(s.icon) + '" alt="" loading="lazy" width="56" height="56"><div class="entry-title"><h3>' + esc(s.name) + '</h3><p>' + esc(s.handle) + '</p></div></div>'
+      + '<div class="entry-main"><img class="entry-icon" src="' + esc(s.icon) + '" alt="" loading="eager" decoding="async" width="56" height="56" onerror="this.onerror=null;this.classList.add(\'icon-fallback\')"><div class="entry-title"><h3>' + esc(s.name) + '</h3><p>' + esc(s.handle) + '</p></div></div>'
       + '<p class="entry-line">' + esc(detail) + '</p>'
       + '<div class="entry-stats"><div><span>月活</span>' + wanMark(s.monthly_users) + '</div><div><span>直邀</span>' + statMark(s.stats.direct) + '</div><div><span>月被动</span>' + statMark(s.stats.passive) + '</div></div>'
       + '</a>';

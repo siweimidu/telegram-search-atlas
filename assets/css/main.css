@@ -344,12 +344,13 @@ h2{font-family:var(--serif);font-size:clamp(2.5rem,4.2vw,3.8rem);line-height:1.1
   .github-btn i{display:none}
   .cover{padding:29px 0 0}
   .eyebrow{font-size:10.5px;margin-bottom:21px;gap:6px}
-  .cover-copy h1{font-size:clamp(1.95rem,10vw,2.8rem);letter-spacing:-.065em;padding-bottom:14px}
+  .cover-copy h1{font-size:clamp(1.72rem,8.6vw,2.45rem);letter-spacing:-.06em;padding-bottom:14px;max-width:100%}
   .cover-copy h1::after{width:48px;height:2px}
   .cover-lede{font-size:18px;line-height:1.8;margin-top:21px}
   .cover-byline{font-size:10.5px;margin-top:18px;gap:5px 8px}
   .cover-tags{margin-top:13px;gap:5px}
   .cover-tags span{font-size:9.5px;padding:2px 8px}
+  .cover-copy h1{white-space:normal;word-break:keep-all}
   .cover-art{height:auto;max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:14px;padding:8px 2px 12px}
   .art-disc{display:none}
   .clip{position:relative;left:auto!important;top:auto!important;width:auto!important;transform:none!important;padding:7px 7px 9px}
@@ -436,7 +437,7 @@ h2{font-family:var(--serif);font-size:clamp(2.5rem,4.2vw,3.8rem);line-height:1.1
 }
 @media (max-width:390px){
   .brand-cn{font-size:15px}
-  .cover-copy h1{font-size:1.95rem}
+  .cover-copy h1{font-size:1.86rem}
   .cover-art{gap:9px}
   .clip-visual{height:98px}
   .clip-b .clip-visual,.clip-c .clip-visual{height:98px}
