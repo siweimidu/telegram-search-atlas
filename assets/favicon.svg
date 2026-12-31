@@ -1,25 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="电报搜索机器人导航">
   <defs>
-    <linearGradient id="fav-bg" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2B241D"/>
-      <stop offset="1" stop-color="#14110E"/>
-    </linearGradient>
-    <linearGradient id="fav-ring" x1="14" y1="13" x2="42" y2="41" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFF8EC"/>
-      <stop offset="1" stop-color="#E6D8BF"/>
+    <linearGradient id="fav-ring" x1="14" y1="12" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E58A5F"/>
+      <stop offset=".55" stop-color="#C85F3A"/>
+      <stop offset="1" stop-color="#9E4223"/>
     </linearGradient>
     <linearGradient id="fav-wing" x1="19" y1="20" x2="36" y2="31" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F5A67E"/>
-      <stop offset=".55" stop-color="#E07A52"/>
-      <stop offset="1" stop-color="#C85F3A"/>
+      <stop stop-color="#F0A078"/>
+      <stop offset=".55" stop-color="#DC7249"/>
+      <stop offset="1" stop-color="#BE5733"/>
     </linearGradient>
     <linearGradient id="fav-fin" x1="23" y1="25" x2="34" y2="33" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#D06B45"/>
-      <stop offset="1" stop-color="#A84A2A"/>
+      <stop stop-color="#B95230"/>
+      <stop offset="1" stop-color="#8E3A1E"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="15" fill="url(#fav-bg)"/>
-  <circle cx="52" cy="12" r="18" fill="#C85F3A" opacity=".14"/>
   <circle cx="27.6" cy="26.6" r="13" fill="none" stroke="url(#fav-ring)" stroke-width="4"/>
   <path d="M36.79 35.79 49.2 48.2" fill="none" stroke="url(#fav-ring)" stroke-width="5.6" stroke-linecap="round"/>
   <path d="M35.85 21.01 19.71 27.46 23.44 30.31Z" fill="url(#fav-wing)" stroke="url(#fav-wing)" stroke-width="1" stroke-linejoin="round"/>
