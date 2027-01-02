@@ -1,135 +1,135 @@
 {
-  "as_of": "2027-01-01",
-  "updated_at": "2027-01-01T14:53:29+08:00",
+  "as_of": "2027-01-02",
+  "updated_at": "2027-01-02T14:11:32+08:00",
   "source": "https://t.me/<username> public pages",
   "items": {
     "kuai": {
-      "monthly_users": 7066307,
-      "approx_wan": 707,
-      "previous": 7049045,
-      "delta": 17262,
+      "monthly_users": 7043119,
+      "approx_wan": 704,
+      "previous": 7066307,
+      "delta": -23188,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "antseek": {
-      "monthly_users": 3318383,
-      "approx_wan": 332,
-      "previous": 3307615,
-      "delta": 10768,
+      "monthly_users": 3326219,
+      "approx_wan": 333,
+      "previous": 3318383,
+      "delta": 7836,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "jsjs": {
-      "monthly_users": 3172884,
-      "approx_wan": 317,
-      "previous": 3136676,
-      "delta": 36208,
+      "monthly_users": 3213263,
+      "approx_wan": 321,
+      "previous": 3172884,
+      "delta": 40379,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "smss": {
-      "monthly_users": 2212073,
-      "approx_wan": 221,
-      "previous": 2495610,
-      "delta": -283537,
+      "monthly_users": 2249372,
+      "approx_wan": 225,
+      "previous": 2212073,
+      "delta": 37299,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "soso": {
-      "monthly_users": 2861888,
-      "approx_wan": 286,
-      "previous": 2848585,
-      "delta": 13303,
+      "monthly_users": 2914356,
+      "approx_wan": 291,
+      "previous": 2861888,
+      "delta": 52468,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "cjyq": {
-      "monthly_users": 1881265,
-      "approx_wan": 188,
-      "previous": 1919096,
-      "delta": -37831,
+      "monthly_users": 1896878,
+      "approx_wan": 190,
+      "previous": 1881265,
+      "delta": 15613,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "haisou": {
-      "monthly_users": 1839903,
-      "approx_wan": 184,
-      "previous": 1823839,
-      "delta": 16064,
+      "monthly_users": 1887568,
+      "approx_wan": 189,
+      "previous": 1839903,
+      "delta": 47665,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "ucuc": {
-      "monthly_users": 1153692,
-      "approx_wan": 115,
+      "monthly_users": 1155296,
+      "approx_wan": 116,
       "previous": 1153692,
-      "delta": 0,
+      "delta": 1604,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "shunsou": {
-      "monthly_users": 1126769,
+      "monthly_users": 1126839,
       "approx_wan": 113,
-      "previous": 1126323,
-      "delta": 446,
+      "previous": 1126769,
+      "delta": 70,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "jiso": {
-      "monthly_users": 1158300,
-      "approx_wan": 116,
-      "previous": 1151907,
-      "delta": 6393,
+      "monthly_users": 1166073,
+      "approx_wan": 117,
+      "previous": 1158300,
+      "delta": 7773,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "zwsy": {
-      "monthly_users": 1021369,
+      "monthly_users": 1021392,
       "approx_wan": 102,
-      "previous": 1021117,
-      "delta": 252,
+      "previous": 1021369,
+      "delta": 23,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "nisou": {
-      "monthly_users": 1139040,
+      "monthly_users": 1135143,
       "approx_wan": 114,
-      "previous": 935409,
-      "delta": 203631,
+      "previous": 1139040,
+      "delta": -3897,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "super": {
       "monthly_users": 960989,
       "approx_wan": 96,
-      "previous": 969783,
-      "delta": -8794,
+      "previous": 960989,
+      "delta": 0,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "weiso": {
-      "monthly_users": 975053,
-      "approx_wan": 98,
-      "previous": 969306,
-      "delta": 5747,
+      "monthly_users": 936532,
+      "approx_wan": 94,
+      "previous": 975053,
+      "delta": -38521,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "supersuo": {
-      "monthly_users": 1003080,
+      "monthly_users": 1003234,
       "approx_wan": 100,
-      "previous": 1002828,
-      "delta": 252,
+      "previous": 1003080,
+      "delta": 154,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "nzss": {
       "monthly_users": 795008,
       "approx_wan": 80,
-      "previous": 773817,
-      "delta": 21191,
+      "previous": 795008,
+      "delta": 0,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "syjq": {
       "monthly_users": 594788,
@@ -137,31 +137,31 @@
       "previous": 594788,
       "delta": 0,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "cjsy": {
-      "monthly_users": 865799,
+      "monthly_users": 865988,
       "approx_wan": 87,
-      "previous": 844810,
-      "delta": 20989,
+      "previous": 865799,
+      "delta": 189,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "teletop": {
-      "monthly_users": 421240,
+      "monthly_users": 419541,
       "approx_wan": 42,
-      "previous": 421794,
-      "delta": -554,
+      "previous": 421240,
+      "delta": -1699,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "cjss": {
-      "monthly_users": 338408,
+      "monthly_users": 338528,
       "approx_wan": 34,
       "previous": 338408,
-      "delta": 0,
+      "delta": 120,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "xbso": {
       "monthly_users": 164763,
@@ -169,55 +169,55 @@
       "previous": 164763,
       "delta": 0,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "ssou": {
-      "monthly_users": 161036,
+      "monthly_users": 161811,
       "approx_wan": 16,
       "previous": 161036,
-      "delta": 0,
+      "delta": 775,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "ssso": {
-      "monthly_users": 131754,
+      "monthly_users": 131778,
       "approx_wan": 13,
-      "previous": 131776,
-      "delta": -22,
+      "previous": 131754,
+      "delta": 24,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "letstg": {
       "monthly_users": 115366,
       "approx_wan": 12,
-      "previous": 115212,
-      "delta": 154,
+      "previous": 115366,
+      "delta": 0,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "jisu55": {
       "monthly_users": 258322,
       "approx_wan": 26,
-      "previous": 232888,
-      "delta": 25434,
+      "previous": 258322,
+      "delta": 0,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "robosearch": {
-      "monthly_users": 24894,
-      "approx_wan": 2,
+      "monthly_users": 25037,
+      "approx_wan": 3,
       "previous": 24894,
-      "delta": 0,
+      "delta": 143,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "jimux": {
-      "monthly_users": 14381,
+      "monthly_users": 14454,
       "approx_wan": 1,
       "previous": 14381,
-      "delta": 0,
+      "delta": 73,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "damosuo": {
       "monthly_users": null,
@@ -230,10 +230,10 @@
     "feimi": {
       "monthly_users": 59937,
       "approx_wan": 6,
-      "previous": null,
-      "delta": null,
+      "previous": 59937,
+      "delta": 0,
       "status": "ok",
-      "last_success": "2027-01-01"
+      "last_success": "2027-01-02"
     },
     "quannsou": {
       "monthly_users": null,
